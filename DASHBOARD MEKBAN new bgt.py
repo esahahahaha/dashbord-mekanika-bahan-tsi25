@@ -621,7 +621,7 @@ from plotly.subplots import make_subplots
 
 st.set_page_config(page_title="Dashboard Mekanika Bahan", layout="wide")
 
-JENIS = {1: "Persegi (Pejal)", 2: "Balok I", 3: "Balok T",
+JENIS = {1: "Persegi", 2: "Balok I", 3: "Balok T",
          4: "Komposit 2 Lapis (Transformasi)",
          5: "Beton Bertulang (Ultimit SNI 2847)", 6: "Persegi Hollow (RHS/SHS)"}
 MERAH, BIRU, HIJAU = "rgba(220,50,50,0.35)", "rgba(50,90,220,0.35)", "#2e7d32"
