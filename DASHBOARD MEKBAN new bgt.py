@@ -619,7 +619,7 @@ import streamlit as st
 import plotly.graph_objects as go
 from plotly.subplots import make_subplots
 
-st.set_page_config(page_title="Dashboard Mekanika Bahan", page_icon="🏗️", layout="wide")
+st.set_page_config(page_title="Dashboard Mekanika Bahan", layout="wide")
 
 JENIS = {1: "Persegi (Pejal)", 2: "Balok I", 3: "Balok T",
          4: "Komposit 2 Lapis (Transformasi)",
@@ -638,7 +638,7 @@ def tampil(fig, **kw):
 # ------------------------------------------------------------------
 # INPUT (SIDEBAR)
 # ------------------------------------------------------------------
-st.sidebar.title("🏗️ Input Perhitungan")
+st.sidebar.title("Input Perhitungan")
 jenis = st.sidebar.selectbox("Jenis penampang", list(JENIS),
                              format_func=lambda k: f"{k}. {JENIS[k]}")
 K = f"j{jenis}"
