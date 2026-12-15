@@ -960,7 +960,7 @@ def fig_rc(o, yp):
 # ------------------------------------------------------------------
 # TAMPILAN UTAMA
 # ------------------------------------------------------------------
-st.title("🏗️ Dashboard Mekanika Bahan")
+st.title("Dashboard Mekanika Bahan")
 st.caption(f"Penampang: **{JENIS[jenis]}** · Standar: SNI 1729 / 2847 / 7973 · "
            "Arahkan kursor ke diagram untuk melihat nilai; gunakan toolbar untuk zoom & unduh PNG.")
 
@@ -976,11 +976,11 @@ c3.metric("Momen izin maks", f"{M_izin:,.2f} kN·m")
 c4.metric("Luas A", f"{R['A']:,.0f} mm²")
 c5.metric("Ix", f"{Ix / 1e6:,.2f} ×10⁶ mm⁴")
 
-tab1, tab2, tab3, tab4 = st.tabs(["📐 Diagram", "✅ Status Keamanan", "📈 Sensitivitas", "📋 Ringkasan & Unduh"])
+tab1, tab2, tab3, tab4 = st.tabs(["Diagram", "Status Keamanan", "Sensitivitas", "Ringkasan & Unduh"])
 
 # ---------------------------- TAB 1 -------------------------------
 with tab1:
-    with st.expander("⚙️ Opsi tampilan & titik tinjau", expanded=True):
+    with st.expander("Opsi tampilan & titik tinjau", expanded=True):
         a1, a2, a3, a4, a5 = st.columns(5)
         o = dict(na=a1.checkbox("Garis netral", True),
                  iz=a2.checkbox("Batas leleh εy" if jenis == 5 else "Batas tegangan izin", True),
