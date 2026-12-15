@@ -638,7 +638,7 @@ def tampil(fig, **kw):
 # ------------------------------------------------------------------
 # INPUT (SIDEBAR)
 # ------------------------------------------------------------------
-st.sidebar.title("ISI INI JINK")
+st.sidebar.title("Input Perhitungan")
 jenis = st.sidebar.selectbox("Jenis penampang", list(JENIS),
                              format_func=lambda k: f"{k}. {JENIS[k]}")
 K = f"j{jenis}"
