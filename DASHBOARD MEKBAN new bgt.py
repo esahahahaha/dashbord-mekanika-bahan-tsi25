@@ -610,7 +610,6 @@ def verifikasi(segmen, M, yb, Ix, baja=None, rc=None):
 
 # ==================================================================
 # ====================  DASHBOARD STREAMLIT  =======================
-#   Jalankan dengan:  streamlit run Pempro_UAS_Dashboard.py
 # ==================================================================
 import inspect
 import pandas as pd
