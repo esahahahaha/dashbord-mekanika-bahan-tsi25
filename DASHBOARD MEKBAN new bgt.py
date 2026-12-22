@@ -1,5 +1,4 @@
-"""Dashboard Mekanika Bahan (Streamlit + Plotly).
-Rumus perhitungan dipertahankan dari Pempro_UAS_FIX.py; bagian bawah file = tampilan dashboard."""
+"""Dashboard Mekanika Bahan (Streamlit + Plotly)."""
 import math
 import numpy as np
 
